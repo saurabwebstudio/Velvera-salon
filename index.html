@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>VELVÉRA — The Beauty Atelier</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header><a class="logo" href="#home">♢ VELVÉRA<small>THE BEAUTY ATELIER</small></a><button id="menu"
+            aria-label="Toggle menu">☰</button>
+        <nav><a href="#home">Home</a><a href="#services">Services</a><a href="#ritual">Our story</a><a
+                href="#gallery">Gallery</a><a class="pill" href="#book">Book a visit ↗</a></nav>
+    </header>
+    <main>
+        <section class="hero" id="home"><video autoplay muted loop playsinline
+                poster="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=1800">
+                <source src="https://videos.pexels.com/video-files/3996970/3996970-hd_1920_1080_25fps.mp4"
+                    type="video/mp4">
+            </video>
+            <div class="shade"></div>
+            <div class="heroText"><span class="eyebrow">THE ART OF FEELING BEAUTIFUL · 01</span>
+                <h1>Beauty, beyond<br><i>the ordinary.</i></h1>
+                <p>A sanctuary for your hair, skin and soul. Discover the art of being beautifully you.</p><a
+                    class="pill" href="#book">Reserve your ritual ↗</a>
+            </div>
+            <div class="seal">✧<br>BEAUTY<br>IN BLOOM</div><span class="scroll">SCROLL TO DISCOVER ↓</span>
+        </section>
+        <div class="ticker">
+            <div>HAIR ARTISTRY ✧ SKIN RITUALS ✧ BRIDAL COUTURE ✧ NAIL ATELIER ✧ HAIR ARTISTRY ✧ SKIN RITUALS ✧ BRIDAL
+                COUTURE ✧ NAIL ATELIER ✧ </div>
+        </div>
+        <section id="services" class="section"><span class="eyebrow">01 / THE MENU</span>
+            <h2>Made for <i>your glow.</i></h2>
+            <div class="cards" id="cards"></div>
+        </section>
+        <section id="ritual" class="story"><img
+                src="https://images.unsplash.com/photo-1600948836101-f9ffda59d250?w=1200" alt="Salon interior"
+                loading="lazy">
+            <div><span class="eyebrow">02 / THE ATELIER</span>
+                <h2>More than a salon.<br><i>A moment for you.</i></h2>
+                <p>Slow down. Indulge in thoughtful beauty rituals, expressive styling and an atmosphere designed to
+                    make every visit feel special.</p><a href="#book" class="pill">Discover your ritual ↗</a>
+            </div>
+        </section>
+        <section class="section" id="gallery"><span class="eyebrow">03 / THE MOOD</span>
+            <h2>Beauty in <i>every detail.</i></h2>
+            <div class="gallery"><img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=900"
+                    alt="Editorial beauty portrait"><img
+                    src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=900"
+                    alt="Makeup collection"><img
+                    src="https://images.unsplash.com/photo-1604654894610-df63bc536371?w=900" alt="Nail artistry"></div>
+        </section>
+        <section id="book" class="booking">
+            <div><span class="eyebrow">04 / YOUR MOMENT</span>
+                <h2>Let's make<br><i>you shine.</i></h2>
+                <p>Choose your beauty ritual and preferred appointment.</p>
+                <p class="muted">Demo studio · Tuesday–Sunday · 10 AM–7 PM</p>
+            </div>
+            <form id="booking"><label>Your name<input name="name" required
+                        placeholder="Full name"></label><label>Phone<input name="phone" type="tel" required
+                        pattern="[+0-9 ()-]{10,16}" placeholder="Phone number"></label><label>Beauty ritual<select
+                        name="service" id="service" required>
+                        <option value="">Select a service</option>
+                    </select></label>
+                <div class="pair"><label>Date<input name="date" type="date" required></label><label>Time<select
+                            name="time" required>
+                            <option>10:00 AM</option>
+                            <option>11:30 AM</option>
+                            <option>1:00 PM</option>
+                            <option>3:00 PM</option>
+                            <option>5:00 PM</option>
+                        </select></label></div><button class="pill" type="submit">Request appointment ↗</button>
+                <p id="result" role="status"></p><small>Demo only — no appointment is sent to a salon.</small>
+            </form>
+        </section>
+    </main>
+    <footer><a class="logo" href="#home">♢ VELVÉRA</a>
+        <p>Beauty, beyond the ordinary.</p><small>Concept salon website · 2026</small>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
